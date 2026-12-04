@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gentle_badger_4560), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-27 |
+| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Hard | 2026-10-27 |
 
 <!-- datadriven:index:end -->
 
